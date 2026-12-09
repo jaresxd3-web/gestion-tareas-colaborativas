@@ -39,3 +39,18 @@ No subir contraseñas, tokens, claves API ni archivos `.env`. El archivo local `
 
 ## Versión de práctica
 v0.1.0
+
+## Flujo de trabajo con Git
+
+Este proyecto utiliza Git y GitHub para organizar
+el desarrollo colaborativo.
+
+### Ramas
+
+- main: versión principal del proyecto.
+- feature/mejora-readme: mejoras en la documentación.
+
+### Pruebas automatizadas
+
+Las pruebas se ejecutan mediante GitHub Actions
+cuando se realizan cambios o Pull Requests.
