@@ -37,5 +37,5 @@ class GestionTareasTests(unittest.TestCase):
         self.assertFalse(resultado)
 
 
-if _name_ == "_main_":
+if__name__main__=="__main__"
     unittest.main()
