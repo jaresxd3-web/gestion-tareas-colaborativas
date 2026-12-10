@@ -1,56 +1,122 @@
+
 # Sistema de Gestión de Tareas Colaborativas
 
-Proyecto académico para demostrar el uso de Git, GitHub, ramas, Pull Requests, resolución de conflictos y CI básico.
+Proyecto académico desarrollado en Python para practicar el control de versiones y el trabajo colaborativo mediante Git y GitHub.
+
+El proyecto permite administrar tareas desde una aplicación sencilla y demuestra el uso de ramas, commits, Pull Requests, resolución de conflictos y automatización de pruebas.
 
 ## Funcionalidades
-- Registrar tareas.
-- Listar tareas.
+
+- Registrar nuevas tareas.
+- Visualizar las tareas registradas.
 - Marcar tareas como completadas.
 - Eliminar tareas.
-- Guardar los datos localmente en `tareas.json`.
+- Guardar información localmente en `tareas.json`.
 
-## Requisitos
+## Tecnologías utilizadas
+
 - Python 3.10 o superior.
 - Git.
+- GitHub.
+- GitHub Actions.
 
-## Ejecución
+## Estructura del proyecto
+
+```text
+gestion-tareas-colaborativas/
+│
+├── .github/
+│   └── workflows/
+│       └── pruebas.yml
+│
+├── tests/
+│   └── test_app.py
+│
+├── app.py
+├── requirements.txt
+├── tareas.json.example
+├── .gitignore
+└── README.md
+```
+
+## Requisitos
+
+- Python 3.10 o superior.
+- Git instalado.
+- Una cuenta de GitHub para colaborar.
+
+## Instalación y ejecución
+
+1. Clonar el repositorio:
+
+```bash
+git clone https://github.com/jaresxd3-web/gestion-tareas-colaborativas.git
+```
+
+2. Entrar en la carpeta del proyecto:
+
+```bash
+cd gestion-tareas-colaborativas
+```
+
+3. Ejecutar la aplicación:
+
 ```bash
 python app.py
 ```
 
 ## Ejecutar pruebas
+
+Para ejecutar las pruebas automatizadas:
+
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-## Flujo de colaboración sugerido
-1. Mantener `main` como rama estable.
-2. Crear una rama por función: `feature/crear-tarea`, `feature/listar-tareas`, `feature/completar-tarea`.
-3. Realizar commits pequeños y descriptivos.
-4. Publicar la rama y abrir un Pull Request hacia `main`.
-5. Solicitar revisión a otro integrante y esperar que las pruebas de GitHub Actions finalicen correctamente.
-6. Resolver cualquier conflicto antes de integrar.
+## Integración continua (CI)
 
-## Demostración de conflicto
-En dos ramas diferentes, modificar la misma línea de este README (por ejemplo, el texto de la descripción). Integrar una rama y luego intentar integrar la otra. Git mostrará un conflicto que debe resolverse editando el archivo, quitando los marcadores `<<<<<<<`, `=======` y `>>>>>>>`, y guardando el contenido final.
+El proyecto utiliza GitHub Actions para ejecutar pruebas automatizadas cuando se realizan cambios mediante `push` o Pull Requests hacia la rama principal.
+
+Esto permite detectar errores antes de integrar modificaciones al proyecto.
+
+## Flujo de colaboración con Git
+
+1. Mantener `main` como rama principal y estable.
+2. Crear una rama independiente para cada modificación.
+3. Realizar commits pequeños y descriptivos.
+4. Publicar los cambios en GitHub.
+5. Crear un Pull Request hacia `main`.
+6. Solicitar la revisión de otro integrante.
+7. Comprobar que las pruebas automatizadas finalicen correctamente.
+8. Integrar los cambios después de su revisión.
+
+### Ramas utilizadas
+
+- `main`: versión principal del proyecto.
+- `feature/mejora-readme`: mejoras en la documentación.
+
+## Resolución de conflictos
+
+Para demostrar la resolución de conflictos, dos integrantes pueden modificar la misma línea del README desde ramas diferentes.
+
+Al intentar integrar ambas modificaciones, Git puede detectar un conflicto. Este debe resolverse revisando los cambios y conservando el contenido correcto.
+
+Durante la resolución se deben eliminar los marcadores:
+
+Después de resolver el conflicto, se guarda el archivo y se confirma la modificación mediante un nuevo commit.
 
 ## Seguridad
-No subir contraseñas, tokens, claves API ni archivos `.env`. El archivo local `tareas.json` se excluye mediante `.gitignore`.
 
-## Versión de práctica
-v0.1.0
+Para proteger el proyecto:
 
-## Flujo de trabajo con Git
+- No publicar contraseñas, tokens ni claves API.
+- No subir archivos `.env`.
+- Excluir archivos locales o información privada mediante `.gitignore`.
+- Revisar los cambios antes de realizar un commit.
 
-Este proyecto utiliza Git y GitHub para organizar
-el desarrollo colaborativo.
+## Versión
 
-### Ramas
+**v0.1.0**
 
-- main: versión principal del proyecto.
-- feature/mejora-readme: mejoras en la documentación.
+Proyecto académico de práctica de Git y GitHub.
 
-### Pruebas automatizadas
-
-Las pruebas se ejecutan mediante GitHub Actions
-cuando se realizan cambios o Pull Requests.
