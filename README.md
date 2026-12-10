@@ -1,41 +1,39 @@
 # Sistema de Gestión de Tareas Colaborativas
 
-Proyecto académico para demostrar el uso de Git, GitHub, ramas, Pull Requests, resolución de conflictos y CI básico.
+Proyecto académico desarrollado en Python para practicar el control de versiones y el trabajo colaborativo mediante Git y GitHub.
+
+El proyecto permite administrar tareas desde una aplicación sencilla y demuestra el uso de ramas, commits, Pull Requests, resolución de conflictos y automatización de pruebas.
 
 ## Funcionalidades
-- Registrar tareas.
-- Listar tareas.
+
+- Registrar nuevas tareas.
+- Visualizar las tareas registradas.
 - Marcar tareas como completadas.
 - Eliminar tareas.
-- Guardar los datos localmente en `tareas.json`.
+- Guardar información localmente en `tareas.json`.
 
-## Requisitos
+## Tecnologías utilizadas
+
 - Python 3.10 o superior.
 - Git.
+- GitHub.
+- GitHub Actions.
+- SQLite no es necesario para este proyecto.
 
-## Ejecución
-```bash
-python app.py
-```
+## Estructura del proyecto
 
-## Ejecutar pruebas
-```bash
-python -m unittest discover -s tests -v
-```
-
-## Flujo de colaboración sugerido
-1. Mantener `main` como rama estable.
-2. Crear una rama por función: `feature/crear-tarea`, `feature/listar-tareas`, `feature/completar-tarea`.
-3. Realizar commits pequeños y descriptivos.
-4. Publicar la rama y abrir un Pull Request hacia `main`.
-5. Solicitar revisión a otro integrante y esperar que las pruebas de GitHub Actions finalicen correctamente.
-6. Resolver cualquier conflicto antes de integrar.
-
-## Demostración de conflicto
-En dos ramas diferentes, modificar la misma línea de este README (por ejemplo, el texto de la descripción). Integrar una rama y luego intentar integrar la otra. Git mostrará un conflicto que debe resolverse editando el archivo, quitando los marcadores `<<<<<<<`, `=======` y `>>>>>>>`, y guardando el contenido final.
-
-## Seguridad
-No subir contraseñas, tokens, claves API ni archivos `.env`. El archivo local `tareas.json` se excluye mediante `.gitignore`.
-
-## Versión de práctica
-v0.1.0
+text
+gestion-tareas-colaborativas/
+│
+├── .github/
+│   └── workflows/
+│       └── pruebas.yml
+│
+├── tests/
+│   └── test_app.py
+│
+├── app.py
+├── requirements.txt
+├── tareas.json.example
+├── .gitignore
+└── README.md
